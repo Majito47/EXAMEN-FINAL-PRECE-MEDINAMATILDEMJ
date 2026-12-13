@@ -8,4 +8,6 @@
 3. Hallazgo principal 1 (según tu consigna)
 4. Hallazgo principal 2, con gráfico (según tu consigna)
 5. Recomendación final
+
+6. 
 https://gamma.app/docs/Acciones-de-acompanamiento-desde-la-preceptoria-pms2ktzyxl09yjy
