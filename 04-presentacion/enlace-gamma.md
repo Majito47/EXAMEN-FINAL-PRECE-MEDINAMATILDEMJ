@@ -9,5 +9,7 @@
 4. Hallazgo principal 2, con gráfico (según tu consigna)
 5. Recomendación final
 
-6. 
+ 
+ - **PRESENTACIÓN:**
+ 
 https://gamma.app/docs/Acciones-de-acompanamiento-desde-la-preceptoria-pms2ktzyxl09yjy
